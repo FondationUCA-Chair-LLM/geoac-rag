@@ -1,0 +1,9 @@
+# Dependencies for the multi-encoder related-work evaluation.
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3         # membership clustering (KMeans, ARI/NMI): exp_membership.py
+torch>=2.0                 # required by the Trans-RAG transformation
+sentence-transformers>=2.2 # encodes the corpus with each encoder (downloads the models)
+datasets>=2.14             # MS MARCO + BEIR benchmarks (retrieval utility): exp_utility.py
+ironcore-alloy>=0.16       # real DCPE (Linux/macOS; NO Windows wheel -> on Windows, DCPE is skipped)
+matplotlib>=3.7            # figures (optional: without it, the CSV/JSON are still produced)

@@ -1,0 +1,224 @@
+% Supplementary derivations for
+% "Isolation Is Not Confidentiality: Security Boundaries of Geometric Access Control in RAG"
+% Build: pdflatex derivations && pdflatex derivations
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=2.6cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\simsame}{\operatorname{sim}_{\mathrm{same}}}
+\newcommand{\simcross}{\operatorname{sim}_{\mathrm{cross}}}
+\newcommand{\PS}{P_{S}}
+
+\title{Complete Derivations for Section 4\\[2pt]
+\large Isolation Is Not Confidentiality: Security Boundaries of\\Geometric Access Control in RAG}
+\author{Steve Durand Nouyep Noundjio et al.\\[2pt]\normalsize LIMOS, CNRS, Universit\'e Clermont Auvergne}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent
+This document gives every step of the derivations of Section~4 of the paper.
+Section~\ref{sec:setting} fixes the notation and the assumptions.
+Section~\ref{sec:isolation} proves the policy-isolation condition of Section~4.2.
+Section~\ref{sec:prob} details the probabilistic separation obtained without an anchor.
+Section~\ref{sec:attacks} derives what the least-squares estimator of Sections~4.3 and~4.4
+recovers from aligned pairs. Equation numbers of the paper are written Eq.~(P$n$).
+
+\section{Setting and notation}
+\label{sec:setting}
+
+An encoder $\Phi$ maps a chunk $c$ to an embedding $e=\Phi(c)\in\R^d$ with $\norm{e}=1$.
+Retrieval ranks candidates by cosine similarity, which for unit-norm vectors is the inner product
+$\ip{x}{y}=x^{\top}y$. Throughout, $\ip{\cdot}{\cdot}$ is the Euclidean inner product and
+$\norm{\cdot}$ the Euclidean norm.
+
+The component model (Eq.~(P3) and (P4)) writes the protected representation of a document
+embedding $e$ under policy $p$, and of a query embedding $e_q$, as
+\begin{equation}
+  v' = N\!\left([\,g(R_p e+n)\,;\,M a_p\,]\right),
+  \qquad
+  v'_q = N\!\left([\,g(R_p e_q)\,;\,M a_p\,]\right),
+  \label{eq:model}
+\end{equation}
+where $R_p\in\R^{d\times d}$ is an orthogonal map, $a_p\in\R^{m}$ is the policy anchor scaled
+by $M\ge 0$, $n$ is a bounded document-side perturbation, $g$ is a possibly nonlinear map,
+$[\,x\,;\,y\,]$ is vertical concatenation and $N(x)=x/\norm{x}$ renormalizes to unit length.
+The noise-free linear component is
+\begin{equation}
+  u_p(e)=[\,R_p e\,;\,M a_p\,]\in\R^{d+m}
+  \qquad (g=\id,\ n=0).
+  \label{eq:u}
+\end{equation}
+
+\paragraph{Assumptions.}
+\begin{enumerate}
+  \item[(A1)] unit-norm embeddings: $\norm{e}=\norm{e_q}=1$;
+  \item[(A2)] orthogonal map: $R_p^{\top}R_p=I$ for every policy $p$;
+  \item[(A3)] unit-norm, mutually orthogonal anchors: $\norm{a_p}=1$, and $\ip{a_p}{a_{p'}}=0$
+        for $p\neq p'$;
+  \item[(A4)] $g=\id$ and $n=0$.
+\end{enumerate}
+Assumption (A3) requires $m$ to be at least the number of policies. The simplest choice is a
+one-hot anchor, $a_p=\mathbf{1}_{p}$, the $p$-th canonical basis vector of $\R^{m}$: then
+$\ip{a_p}{a_p}=1$ and $\ip{a_p}{a_{p'}}=0$ hold by inspection. The key-parametrized dimension
+augmentation evaluated in the paper adds one policy-specific coordinate of value $\alpha$, i.e.\
+$M a_p=\alpha\,\mathbf{1}_p$, so that $M=\alpha$ in this notation.
+
+\section{Policy isolation with an anchor (Section 4.2)}
+\label{sec:isolation}
+
+Consider an authorized query $e_q$ under policy $p$ and a stored document $e$ governed either by
+the same policy $p$ or by another policy $p'\neq p$.
+
+\begin{lemma}[same-policy inner product, Eq.~(P5)]
+\label{lem:same}
+Under (A1) to (A4),
+\[
+  \ip{u_p(e_q)}{u_p(e)}=\ip{e_q}{e}+M^2 .
+\]
+\end{lemma}
+\begin{proof}
+The inner product of two concatenated vectors is the sum of the inner products of their blocks:
+\[
+  \ip{u_p(e_q)}{u_p(e)}
+  = \ip{R_p e_q}{R_p e} + \ip{M a_p}{M a_p}
+  = e_q^{\top}R_p^{\top}R_p\,e + M^2\ip{a_p}{a_p}
+  = \ip{e_q}{e} + M^2 ,
+\]
+using $R_p^{\top}R_p=I$ (A2) for the first term and $\ip{a_p}{a_p}=\norm{a_p}^2=1$ (A3) for the
+second.
+\end{proof}
+
+\begin{lemma}[cross-policy inner product, Eq.~(P6)]
+\label{lem:cross}
+Under (A1) to (A4), for $p'\neq p$,
+\[
+  \ip{u_p(e_q)}{u_{p'}(e)}=\ip{R_p e_q}{R_{p'} e} .
+\]
+\end{lemma}
+\begin{proof}
+As above, $\ip{u_p(e_q)}{u_{p'}(e)} = \ip{R_p e_q}{R_{p'} e} + M^2\ip{a_p}{a_{p'}}$, and the second
+term vanishes because $\ip{a_p}{a_{p'}}=0$ for $p\neq p'$ (A3). The first term does not simplify,
+since $R_p^{\top}R_{p'}\neq I$ in general.
+\end{proof}
+
+\begin{lemma}[norms, Eq.~(P7)]
+\label{lem:norm}
+Under (A1) to (A4), $\norm{u_p(e)}^2=\norm{u_p(e_q)}^2=1+M^2$ for every policy $p$.
+\end{lemma}
+\begin{proof}
+$\norm{u_p(e)}^2=\norm{R_p e}^2+\norm{M a_p}^2 = e^{\top}R_p^{\top}R_p e + M^2\norm{a_p}^2
+= \norm{e}^2 + M^2 = 1+M^2$, by (A2), (A3) and (A1). The same holds for $e_q$.
+\end{proof}
+
+Since $N(\cdot)$ only rescales, the cosine similarity between the protected query and a protected
+document is the inner product of the unnormalized vectors divided by the product of their norms.
+By Lemmas~\ref{lem:same} to~\ref{lem:norm}, both similarities share the denominator
+$\sqrt{1+M^2}\cdot\sqrt{1+M^2}=1+M^2$, which gives Eq.~(P8) and (P9):
+\begin{equation}
+  \simsame=\frac{\ip{e_q}{e}+M^2}{1+M^2},
+  \qquad
+  \simcross=\frac{\ip{R_p e_q}{R_{p'} e}}{1+M^2}.
+  \label{eq:sims}
+\end{equation}
+
+\begin{proposition}[sufficient condition for isolation, Eq.~(P11)]
+\label{prop:M}
+Under (A1) to (A4), if $M^2>2$ then every same-policy query-document pair ranks strictly above
+every cross-policy pair, whatever the contents $e_q$ and $e$.
+\end{proposition}
+\begin{proof}
+By (A1) and the Cauchy-Schwarz inequality, $-1\le\ip{e_q}{e}\le 1$. By (A2), $R_p e_q$ and
+$R_{p'}e$ are unit vectors, hence $|\ip{R_p e_q}{R_{p'} e}|\le 1$ (Eq.~(P10)). The denominator
+$1+M^2$ is common to both similarities in~\eqref{eq:sims}, so the ranking depends only on the
+numerators. The same-policy numerator is at least $M^2-1$ and the cross-policy numerator is at most
+$1$. Hence $\simsame>\simcross$ for every pair as soon as $M^2-1>1$, that is, $M^2>2$.
+\end{proof}
+
+\begin{remark}[tightness]
+The condition is sharp in the worst case: with $\ip{e_q}{e}=-1$ (a same-policy document opposite
+to the query) and $\ip{R_p e_q}{R_{p'} e}=1$ (a cross-policy document whose protected vector is
+aligned with the protected query), $M^2=2$ gives equality. Real corpora are far from this case,
+which is why strict separation is observed for much smaller $M$; the bound is a worst-case
+guarantee.
+\end{remark}
+
+\begin{remark}[shared orthogonal map]
+The key-parametrized augmentation uses one map $R$ shared by all policies. The cross-policy
+numerator is then $\ip{R e_q}{R e}=\ip{e_q}{e}\le 1$, and Proposition~\ref{prop:M} applies
+unchanged: the anchor alone separates the policies.
+\end{remark}
+
+\section{Probabilistic separation without an anchor}
+\label{sec:prob}
+
+Let $R_p$ and $R_{p'}$ be independent orthogonal maps drawn uniformly at random (Haar
+distribution). Then $U=R_p^{\top}R_{p'}$ is itself uniformly distributed and
+$\ip{R_p e_q}{R_{p'} e}=\ip{e_q}{U e}$, where $Ue$ is a uniformly random unit vector, independent
+of $e_q$. For such a vector $x$ and a fixed unit vector $y$, $\mathbb{E}[\ip{x}{y}]=0$ and
+$\mathbb{E}[\ip{x}{y}^2]=1/d$, because the $d$ squared coordinates of $x$ sum to one and have equal
+expectation. Cross-policy inner products therefore have standard deviation $1/\sqrt{d}$, about
+$0.05$ for $d=384$, and the largest of $N$ of them is of order $\sqrt{2\ln N}/\sqrt{d}$, about
+$0.2$ for $N\approx 3{,}200$ cross-policy documents. This is below the same-policy cosines that
+populate a top-$10$ list, which is why independently keyed orthogonal maps already yield zero
+measured cross-policy retrieval (Section~5.2 of the paper), while only the anchor provides the
+deterministic guarantee of Proposition~\ref{prop:M}. The argument is stated for uniformly random
+maps; for the coordinate permutation used by the DCPE implementation, isolation is established
+empirically.
+
+\section{The least-squares estimator (Sections 4.3 and 4.4)}
+\label{sec:attacks}
+
+The curious user holds $n$ aligned pairs $(e_i,v'_i)$ of a target policy. Consider the linear
+noise-free case $v'_i=R e_i$ with $R$ orthogonal and no anchor (the anchor is a constant block,
+absorbed by the intercept of the affine regression used in the artifact and recovered from a single
+pair). Stack the embeddings as the rows of $E\in\R^{n\times d}$ and the protected representations
+as the rows of $V=E R^{\top}$. Both attacks use the minimum-norm least-squares solution, given by
+the Moore-Penrose pseudo-inverse $(\cdot)^{+}$. Let $\PS=E^{+}E$ be the orthogonal projector onto
+$S=\operatorname{span}\{e_1,\dots,e_n\}$, and recall that $(E R^{\top})^{+}=R\,E^{+}$ because
+$R^{\top}$ is orthogonal.
+
+\paragraph{Reconstruction ($v'\to e$, Section 4.3).}
+The estimator is $W_{\mathrm{rec}}=V^{+}E=(ER^{\top})^{+}E=R\,E^{+}E=R\,\PS$. Applied to the
+protected query $v'_q=Re_q$, written as the row $e_q^{\top}R^{\top}$, it gives
+$\hat e_q^{\top}=e_q^{\top}R^{\top}R\,\PS=e_q^{\top}\PS$, i.e.\ $\hat e_q=\PS e_q$ since $\PS$ is
+symmetric. The reconstruction is exact on $S$ and the error is
+\[
+  \norm{e_q-\hat e_q}=\norm{(I-\PS)\,e_q},
+\]
+the component of the query outside the span of the observed embeddings. It does not depend on $R$:
+what limits the attack is the coverage of the embedding space by the observed pairs, not the secrecy
+of $R$. A Procrustes estimate of $R$ itself would need about $d$ linearly independent pairs;
+reproducing the ranking needs fewer, because learned embeddings concentrate in a low-dimensional
+subspace (Section~5.3 of the paper), so a few hundred pairs already span the directions that decide
+the top-$10$.
+
+\paragraph{Query forgery ($e\to v'$, Section 4.4).}
+The estimator is $W_{\mathrm{forge}}=E^{+}V=E^{+}ER^{\top}=\PS R^{\top}$, and the forged query is
+$\hat v_q^{\prime\top}=e_q^{\top}\PS R^{\top}$, i.e.\ $\hat v'_q=R\,\PS e_q$. Ranking the stored
+representations $v'_j=Re_j$ by $\ip{\hat v'_q}{v'_j}=\ip{R\PS e_q}{Re_j}=\ip{\PS e_q}{e_j}$ uses
+exactly the scores of the reconstruction attack, $\ip{\hat e_q}{e_j}$. In the linear noise-free
+case the two attacks therefore induce the same ranking and the same cost $n^\star$; this is the
+behaviour measured for the noise-free key-parametrized augmentation. When the stored
+representations carry a perturbation ($v'_i=Re_i+n_i$), the noise sits on the regression target of
+the forgery estimator, $W_{\mathrm{forge}}=\PS R^{\top}+E^{+}\mathcal{N}$ with $\mathcal{N}$ the
+matrix of perturbations, and is amplified by $E^{+}$, whereas for reconstruction it sits on the
+regressors and only attenuates the estimate. This is consistent with the higher forgery cost
+measured for the perturbed mechanisms. The attack cost $n^\star$ is defined in Section~5.1 of the
+paper and in the README of this artifact.
+
+\end{document}

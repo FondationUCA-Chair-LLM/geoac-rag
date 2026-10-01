@@ -1,0 +1,4 @@
+strategy,recall_at_10_mean,recall_at_10_std
+unfiltered,0.3257,0.0084
+oracle,0.5086,0.0179
+geometric,0.5086,0.0179

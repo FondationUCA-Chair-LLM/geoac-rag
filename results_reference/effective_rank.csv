@@ -1,0 +1,4 @@
+encoder,d,participation_ratio,dims_at_90pct_var
+sentence-transformers/all-MiniLM-L6-v2,384,54.6,159
+sentence-transformers/all-mpnet-base-v2,768,53.9,182
+thenlper/gte-large,1024,64.8,291

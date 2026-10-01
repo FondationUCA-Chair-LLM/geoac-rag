@@ -1,0 +1,7 @@
+transformation,D,ARI_mean,ARI_std,NMI_mean,NMI_std
+No access control,768,0.0009,0.0004,0.0071,0.0009
+No access control,768,0.0009,0.0004,0.0071,0.0009
+Thuillier,781,1.0000,0.0000,1.0000,0.0000
+Trans-RAG,768,1.0000,0.0000,1.0000,0.0000
+Fusion TR(+)Th,781,1.0000,0.0000,1.0000,0.0000
+DCPE (SDK),768,0.9960,0.0003,0.9948,0.0005

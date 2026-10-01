@@ -1,0 +1,37 @@
+dataset,encoder,d,construction,recall_at_10,ndcg_at_10,n_queries,n_passages
+MS MARCO,sentence-transformers/all-MiniLM-L6-v2,384,clear,0.9858,0.6994,306,3047
+MS MARCO,sentence-transformers/all-MiniLM-L6-v2,384,Trans-RAG,0.9891,0.6962,306,3047
+MS MARCO,sentence-transformers/all-MiniLM-L6-v2,384,DCPE (SDK),0.9858,0.6971,306,3047
+MS MARCO,sentence-transformers/all-mpnet-base-v2,768,clear,0.9951,0.7288,306,3047
+MS MARCO,sentence-transformers/all-mpnet-base-v2,768,Trans-RAG,0.9951,0.7256,306,3047
+MS MARCO,sentence-transformers/all-mpnet-base-v2,768,DCPE (SDK),0.9951,0.7286,306,3047
+MS MARCO,thenlper/gte-large,1024,clear,1.0000,0.7171,306,3047
+MS MARCO,thenlper/gte-large,1024,Trans-RAG,1.0000,0.7150,306,3047
+MS MARCO,thenlper/gte-large,1024,DCPE (SDK),1.0000,0.7193,306,3047
+BEIR NFCorpus,sentence-transformers/all-MiniLM-L6-v2,384,clear,0.3026,0.3181,323,3633
+BEIR NFCorpus,sentence-transformers/all-MiniLM-L6-v2,384,Trans-RAG,0.3005,0.3171,323,3633
+BEIR NFCorpus,sentence-transformers/all-MiniLM-L6-v2,384,DCPE (SDK),0.3017,0.3176,323,3633
+BEIR NFCorpus,sentence-transformers/all-mpnet-base-v2,768,clear,0.3202,0.3348,323,3633
+BEIR NFCorpus,sentence-transformers/all-mpnet-base-v2,768,Trans-RAG,0.3249,0.3375,323,3633
+BEIR NFCorpus,sentence-transformers/all-mpnet-base-v2,768,DCPE (SDK),0.3196,0.3340,323,3633
+BEIR NFCorpus,thenlper/gte-large,1024,clear,0.3623,0.3826,323,3633
+BEIR NFCorpus,thenlper/gte-large,1024,Trans-RAG,0.3590,0.3809,323,3633
+BEIR NFCorpus,thenlper/gte-large,1024,DCPE (SDK),0.3624,0.3834,323,3633
+BEIR SciFact,sentence-transformers/all-MiniLM-L6-v2,384,clear,0.7833,0.6451,300,5183
+BEIR SciFact,sentence-transformers/all-MiniLM-L6-v2,384,Trans-RAG,0.7900,0.6438,300,5183
+BEIR SciFact,sentence-transformers/all-MiniLM-L6-v2,384,DCPE (SDK),0.7817,0.6434,300,5183
+BEIR SciFact,sentence-transformers/all-mpnet-base-v2,768,clear,0.7901,0.6557,300,5183
+BEIR SciFact,sentence-transformers/all-mpnet-base-v2,768,Trans-RAG,0.7917,0.6536,300,5183
+BEIR SciFact,sentence-transformers/all-mpnet-base-v2,768,DCPE (SDK),0.7901,0.6558,300,5183
+BEIR SciFact,thenlper/gte-large,1024,clear,0.8682,0.7417,300,5183
+BEIR SciFact,thenlper/gte-large,1024,Trans-RAG,0.8699,0.7403,300,5183
+BEIR SciFact,thenlper/gte-large,1024,DCPE (SDK),0.8716,0.7419,300,5183
+BEIR FiQA,sentence-transformers/all-MiniLM-L6-v2,384,clear,0.4418,0.3687,648,57638
+BEIR FiQA,sentence-transformers/all-MiniLM-L6-v2,384,Trans-RAG,0.4349,0.3628,648,57638
+BEIR FiQA,sentence-transformers/all-MiniLM-L6-v2,384,DCPE (SDK),0.4401,0.3684,648,57638
+BEIR FiQA,sentence-transformers/all-mpnet-base-v2,768,clear,0.5819,0.4996,648,57638
+BEIR FiQA,sentence-transformers/all-mpnet-base-v2,768,Trans-RAG,0.5834,0.5013,648,57638
+BEIR FiQA,sentence-transformers/all-mpnet-base-v2,768,DCPE (SDK),0.5822,0.4986,648,57638
+BEIR FiQA,thenlper/gte-large,1024,clear,0.5123,0.4451,648,57638
+BEIR FiQA,thenlper/gte-large,1024,Trans-RAG,0.5089,0.4423,648,57638
+BEIR FiQA,thenlper/gte-large,1024,DCPE (SDK),0.5136,0.4456,648,57638

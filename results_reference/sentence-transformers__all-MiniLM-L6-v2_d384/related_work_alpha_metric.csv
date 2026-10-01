@@ -1,0 +1,4 @@
+config,alpha,metric,QVR_mean,UCR_mean,recall_mean,recall_std
+"extradim a=1000, cosine (paper)",1000,cosine,0.0000,0.0000,0.9961,0.0009
+"extradim a=1e9, l2 (native code)",1e+09,l2,0.0000,0.0000,0.9998,0.0001
+"extradim a=1e9, cosine (ported)",1e+09,cosine,0.0000,0.0000,0.0219,0.0008

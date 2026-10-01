@@ -1,0 +1,187 @@
+{
+  "config": {
+    "experiment": "related_work_isolation",
+    "dataset": "embeddings_sentence-transformers__all-mpnet-base-v2_d768.npz",
+    "encoder_dim": 768,
+    "n_policies": 9,
+    "n_store": 400,
+    "n_query": 40,
+    "k": 10,
+    "n_seeds": 3,
+    "alpha_high_value": 1000.0,
+    "dpe_factor": 0.1,
+    "search_metric": "cosine",
+    "metrics_def": {
+      "QVR": "fraction of queries whose top-k contains >=1 chunk from another policy",
+      "UCR": "fraction of all retrieved chunks that belong to another policy",
+      "recall@k": "overlap of transformed top-k vs clear top-k of the same policy"
+    },
+    "sources": {
+      "transrag": {
+        "repo": "https://github.com/Ameame1/TransRAG",
+        "file": "src/vector2trans.py",
+        "commit": "15ca5f6ed50a4ed9c5a785e6372ef8bbb749e163"
+      },
+      "thuillier": {
+        "repo": "https://gitlab.com/uniluxembourg/snt/sedan/paige/access_control_exp",
+        "files": [
+          "security.py",
+          "dim_experiment_split_logged_high_value_encoding.py"
+        ],
+        "commit": "b2148db14aa6c31bcc2f0f33d52738c1b48a8f5a"
+      },
+      "dcpe": {
+        "pkg": "ironcore-alloy",
+        "mechanism": "scale-and-perturb (DCPE)"
+      }
+    },
+    "timestamp": "2026-09-22T02:41:48"
+  },
+  "results": {
+    "No access control": {
+      "per_seed": {
+        "QVR": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "UCR": [
+          0.8619444444444444,
+          0.865,
+          0.8616666666666667
+        ],
+        "recall": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "mean": {
+        "QVR": 1.0,
+        "UCR": 0.8628703703703704,
+        "recall": 1.0
+      },
+      "std": {
+        "QVR": 0.0,
+        "UCR": 0.0015101394842870432,
+        "recall": 0.0
+      }
+    },
+    "Thuillier": {
+      "per_seed": {
+        "QVR": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "UCR": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "recall": [
+          0.9997222222222222,
+          1.0,
+          1.0
+        ]
+      },
+      "mean": {
+        "QVR": 0.0,
+        "UCR": 0.0,
+        "recall": 0.9999074074074074
+      },
+      "std": {
+        "QVR": 0.0,
+        "UCR": 0.0,
+        "recall": 0.0001309457002197515
+      }
+    },
+    "Trans-RAG": {
+      "per_seed": {
+        "QVR": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "UCR": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "recall": [
+          0.9436111111111113,
+          0.9486111111111111,
+          0.95
+        ]
+      },
+      "mean": {
+        "QVR": 0.0,
+        "UCR": 0.0,
+        "recall": 0.9474074074074075
+      },
+      "std": {
+        "QVR": 0.0,
+        "UCR": 0.0,
+        "recall": 0.0027436171092645374
+      }
+    },
+    "Fusion TR(+)Th": {
+      "per_seed": {
+        "QVR": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "UCR": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "recall": [
+          0.9436111111111113,
+          0.9486111111111111,
+          0.95
+        ]
+      },
+      "mean": {
+        "QVR": 0.0,
+        "UCR": 0.0,
+        "recall": 0.9474074074074075
+      },
+      "std": {
+        "QVR": 0.0,
+        "UCR": 0.0,
+        "recall": 0.0027436171092645374
+      }
+    },
+    "DCPE (SDK)": {
+      "per_seed": {
+        "QVR": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "UCR": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "recall": [
+          0.9691666666666666,
+          0.9758333333333333,
+          0.9736111111111111
+        ]
+      },
+      "mean": {
+        "QVR": 0.0,
+        "UCR": 0.0,
+        "recall": 0.9728703703703703
+      },
+      "std": {
+        "QVR": 0.0,
+        "UCR": 0.0,
+        "recall": 0.0027715980642770118
+      }
+    }
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "config": {
+    "encoders": [
+      "sentence-transformers/all-MiniLM-L6-v2",
+      "sentence-transformers/all-mpnet-base-v2",
+      "thenlper/gte-large"
+    ],
+    "max_docs_per_policy": null,
+    "timestamp": "2026-09-22T02:48:56",
+    "forge_nstar_note": "forge n* recomputed on 2026-09-24T23:47:07 from related_work_forge_curve.csv with the absolute threshold 0.8 (same rule as recovery); the original run used 0.9 x ceiling"
+  },
+  "by_encoder": {
+    "sentence-transformers/all-MiniLM-L6-v2": {
+      "d": 384,
+      "constructions": {
+        "No access control": {
+          "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+          "d": 384,
+          "construction": "No access control",
+          "D": "384",
+          "recon_nstar_0.80": "300",
+          "recon_nstar_0.90": "400",
+          "forge_nstar": "",
+          "forge_ceiling": "",
+          "QVR": "1.0000",
+          "UCR": "0.8619",
+          "recall": "1.0000",
+          "ARI": "0.0004"
+        },
+        "Trans-RAG": {
+          "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+          "d": 384,
+          "construction": "Trans-RAG",
+          "D": "384",
+          "recon_nstar_0.80": "300",
+          "recon_nstar_0.90": "",
+          "forge_nstar": "500",
+          "forge_ceiling": "0.863",
+          "QVR": "0.0000",
+          "UCR": "0.0000",
+          "recall": "0.9260",
+          "ARI": "1.0000"
+        },
+        "Thuillier": {
+          "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+          "d": 384,
+          "construction": "Thuillier",
+          "D": "397",
+          "recon_nstar_0.80": "300",
+          "recon_nstar_0.90": "300",
+          "forge_nstar": "300",
+          "forge_ceiling": "0.981",
+          "QVR": "0.0000",
+          "UCR": "0.0000",
+          "recall": "0.9961",
+          "ARI": "1.0000"
+        },
+        "DCPE (SDK)": {
+          "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+          "d": 384,
+          "construction": "DCPE (SDK)",
+          "D": "384",
+          "recon_nstar_0.80": "300",
+          "recon_nstar_0.90": "3500",
+          "forge_nstar": "500",
+          "forge_ceiling": "0.903",
+          "QVR": "0.0046",
+          "UCR": "0.0006",
+          "recall": "0.9708",
+          "ARI": "0.9719"
+        },
+        "Fusion TR(+)Th": {
+          "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+          "d": 384,
+          "construction": "Fusion TR(+)Th",
+          "D": "397",
+          "recon_nstar_0.80": "200",
+          "recon_nstar_0.90": "",
+          "forge_nstar": "500",
+          "forge_ceiling": "0.863",
+          "QVR": "0.0000",
+          "UCR": "0.0000",
+          "recall": "0.9260",
+          "ARI": "1.0000"
+        }
+      }
+    },
+    "sentence-transformers/all-mpnet-base-v2": {
+      "d": 768,
+      "constructions": {
+        "No access control": {
+          "encoder": "sentence-transformers/all-mpnet-base-v2",
+          "d": 768,
+          "construction": "No access control",
+          "D": "768",
+          "recon_nstar_0.80": "200",
+          "recon_nstar_0.90": "400",
+          "forge_nstar": "",
+          "forge_ceiling": "",
+          "QVR": "1.0000",
+          "UCR": "0.8629",
+          "recall": "1.0000",
+          "ARI": "0.0009"
+        },
+        "Trans-RAG": {
+          "encoder": "sentence-transformers/all-mpnet-base-v2",
+          "d": 768,
+          "construction": "Trans-RAG",
+          "D": "768",
+          "recon_nstar_0.80": "300",
+          "recon_nstar_0.90": "400",
+          "forge_nstar": "1000",
+          "forge_ceiling": "0.9",
+          "QVR": "0.0000",
+          "UCR": "0.0000",
+          "recall": "0.9474",
+          "ARI": "1.0000"
+        },
+        "Thuillier": {
+          "encoder": "sentence-transformers/all-mpnet-base-v2",
+          "d": 768,
+          "construction": "Thuillier",
+          "D": "781",
+          "recon_nstar_0.80": "200",
+          "recon_nstar_0.90": "500",
+          "forge_nstar": "200",
+          "forge_ceiling": "0.996",
+          "QVR": "0.0000",
+          "UCR": "0.0000",
+          "recall": "0.9999",
+          "ARI": "1.0000"
+        },
+        "DCPE (SDK)": {
+          "encoder": "sentence-transformers/all-mpnet-base-v2",
+          "d": 768,
+          "construction": "DCPE (SDK)",
+          "D": "768",
+          "recon_nstar_0.80": "300",
+          "recon_nstar_0.90": "1000",
+          "forge_nstar": "1000",
+          "forge_ceiling": "0.905",
+          "QVR": "0.0000",
+          "UCR": "0.0000",
+          "recall": "0.9729",
+          "ARI": "0.9960"
+        },
+        "Fusion TR(+)Th": {
+          "encoder": "sentence-transformers/all-mpnet-base-v2",
+          "d": 768,
+          "construction": "Fusion TR(+)Th",
+          "D": "781",
+          "recon_nstar_0.80": "200",
+          "recon_nstar_0.90": "400",
+          "forge_nstar": "1000",
+          "forge_ceiling": "0.9",
+          "QVR": "0.0000",
+          "UCR": "0.0000",
+          "recall": "0.9474",
+          "ARI": "1.0000"
+        }
+      }
+    },
+    "thenlper/gte-large": {
+      "d": 1024,
+      "constructions": {
+        "No access control": {
+          "encoder": "thenlper/gte-large",
+          "d": 1024,
+          "construction": "No access control",
+          "D": "1024",
+          "recon_nstar_0.80": "300",
+          "recon_nstar_0.90": "500",
+          "forge_nstar": "",
+          "forge_ceiling": "",
+          "QVR": "1.0000",
+          "UCR": "0.8573",
+          "recall": "1.0000",
+          "ARI": "0.0008"
+        },
+        "Trans-RAG": {
+          "encoder": "thenlper/gte-large",
+          "d": 1024,
+          "construction": "Trans-RAG",
+          "D": "1024",
+          "recon_nstar_0.80": "400",
+          "recon_nstar_0.90": "",
+          "forge_nstar": "1800",
+          "forge_ceiling": "0.843",
+          "QVR": "0.0000",
+          "UCR": "0.0000",
+          "recall": "0.9107",
+          "ARI": "1.0000"
+        },
+        "Thuillier": {
+          "encoder": "thenlper/gte-large",
+          "d": 1024,
+          "construction": "Thuillier",
+          "D": "1037",
+          "recon_nstar_0.80": "300",
+          "recon_nstar_0.90": "500",
+          "forge_nstar": "300",
+          "forge_ceiling": "1.0",
+          "QVR": "0.0000",
+          "UCR": "0.0000",
+          "recall": "1.0000",
+          "ARI": "1.0000"
+        },
+        "DCPE (SDK)": {
+          "encoder": "thenlper/gte-large",
+          "d": 1024,
+          "construction": "DCPE (SDK)",
+          "D": "1024",
+          "recon_nstar_0.80": "400",
+          "recon_nstar_0.90": "2100",
+          "forge_nstar": "1200",
+          "forge_ceiling": "0.898",
+          "QVR": "0.0000",
+          "UCR": "0.0000",
+          "recall": "0.9647",
+          "ARI": "1.0000"
+        },
+        "Fusion TR(+)Th": {
+          "encoder": "thenlper/gte-large",
+          "d": 1024,
+          "construction": "Fusion TR(+)Th",
+          "D": "1037",
+          "recon_nstar_0.80": "400",
+          "recon_nstar_0.90": "",
+          "forge_nstar": "1800",
+          "forge_ceiling": "0.843",
+          "QVR": "0.0000",
+          "UCR": "0.0000",
+          "recall": "0.9107",
+          "ARI": "1.0000"
+        }
+      }
+    }
+  }
+}

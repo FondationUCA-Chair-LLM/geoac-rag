@@ -1,0 +1,11 @@
+construction,D,seuil,nstar_topk
+No access control,384,0.8,300
+No access control,384,0.9,400
+Trans-RAG,384,0.8,300
+Trans-RAG,384,0.9,
+Thuillier,397,0.8,300
+Thuillier,397,0.9,300
+DCPE (SDK),384,0.8,300
+DCPE (SDK),384,0.9,3500
+Fusion TR(+)Th,397,0.8,200
+Fusion TR(+)Th,397,0.9,

@@ -1,0 +1,16 @@
+encoder,d,construction,D,recon_nstar_0.80,recon_nstar_0.90,forge_nstar,forge_ceiling,QVR,UCR,recall,ARI
+sentence-transformers/all-MiniLM-L6-v2,384,No access control,384,300,400,,,1.0000,0.8619,1.0000,0.0004
+sentence-transformers/all-MiniLM-L6-v2,384,Trans-RAG,384,300,,500,0.863,0.0000,0.0000,0.9260,1.0000
+sentence-transformers/all-MiniLM-L6-v2,384,Thuillier,397,300,300,300,0.981,0.0000,0.0000,0.9961,1.0000
+sentence-transformers/all-MiniLM-L6-v2,384,DCPE (SDK),384,300,3500,500,0.903,0.0046,0.0006,0.9708,0.9719
+sentence-transformers/all-MiniLM-L6-v2,384,Fusion TR(+)Th,397,200,,500,0.863,0.0000,0.0000,0.9260,1.0000
+sentence-transformers/all-mpnet-base-v2,768,No access control,768,200,400,,,1.0000,0.8629,1.0000,0.0009
+sentence-transformers/all-mpnet-base-v2,768,Trans-RAG,768,300,400,1000,0.9,0.0000,0.0000,0.9474,1.0000
+sentence-transformers/all-mpnet-base-v2,768,Thuillier,781,200,500,200,0.996,0.0000,0.0000,0.9999,1.0000
+sentence-transformers/all-mpnet-base-v2,768,DCPE (SDK),768,300,1000,1000,0.905,0.0000,0.0000,0.9729,0.9960
+sentence-transformers/all-mpnet-base-v2,768,Fusion TR(+)Th,781,200,400,1000,0.9,0.0000,0.0000,0.9474,1.0000
+thenlper/gte-large,1024,No access control,1024,300,500,,,1.0000,0.8573,1.0000,0.0008
+thenlper/gte-large,1024,Trans-RAG,1024,400,,1800,0.843,0.0000,0.0000,0.9107,1.0000
+thenlper/gte-large,1024,Thuillier,1037,300,500,300,1.0,0.0000,0.0000,1.0000,1.0000
+thenlper/gte-large,1024,DCPE (SDK),1024,400,2100,1200,0.898,0.0000,0.0000,0.9647,1.0000
+thenlper/gte-large,1024,Fusion TR(+)Th,1037,400,,1800,0.843,0.0000,0.0000,0.9107,1.0000

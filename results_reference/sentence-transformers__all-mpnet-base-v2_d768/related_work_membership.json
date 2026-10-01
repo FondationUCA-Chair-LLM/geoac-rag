@@ -1,0 +1,70 @@
+{
+  "config": {
+    "experiment": "related_work_membership",
+    "attack": "store-only clustering (KMeans m clusters, ARI/NMI vs true partition)",
+    "dataset": "embeddings_sentence-transformers__all-mpnet-base-v2_d768.npz",
+    "encoder_dim": 768,
+    "n_policies": 9,
+    "per_policy": 300,
+    "n_docs": 2700,
+    "n_kmeans_seeds": 5,
+    "alpha_high_value": 1000.0,
+    "sources": {
+      "transrag": {
+        "repo": "https://github.com/Ameame1/TransRAG",
+        "file": "src/vector2trans.py",
+        "commit": "15ca5f6ed50a4ed9c5a785e6372ef8bbb749e163"
+      },
+      "thuillier": {
+        "repo": "https://gitlab.com/uniluxembourg/snt/sedan/paige/access_control_exp",
+        "files": [
+          "security.py",
+          "dim_experiment_split_logged_high_value_encoding.py"
+        ],
+        "commit": "b2148db14aa6c31bcc2f0f33d52738c1b48a8f5a"
+      },
+      "dcpe": {
+        "pkg": "ironcore-alloy",
+        "mechanism": "scale-and-perturb (DCPE)"
+      }
+    },
+    "timestamp": "2026-09-22T02:43:30"
+  },
+  "results": {
+    "No access control": {
+      "D": 768,
+      "ARI_mean": 0.0008659601353617144,
+      "ARI_std": 0.00038405913365481965,
+      "NMI_mean": 0.007139210145080524,
+      "NMI_std": 0.0008623790358846393
+    },
+    "Thuillier": {
+      "D": 781,
+      "ARI_mean": 1.0,
+      "ARI_std": 0.0,
+      "NMI_mean": 1.0,
+      "NMI_std": 0.0
+    },
+    "Trans-RAG": {
+      "D": 768,
+      "ARI_mean": 1.0,
+      "ARI_std": 0.0,
+      "NMI_mean": 1.0,
+      "NMI_std": 0.0
+    },
+    "Fusion TR(+)Th": {
+      "D": 781,
+      "ARI_mean": 1.0,
+      "ARI_std": 0.0,
+      "NMI_mean": 1.0,
+      "NMI_std": 0.0
+    },
+    "DCPE (SDK)": {
+      "D": 768,
+      "ARI_mean": 0.9960009502931688,
+      "ARI_std": 0.0003320933015565686,
+      "NMI_mean": 0.9948103073766713,
+      "NMI_std": 0.0004516661492979912
+    }
+  }
+}

@@ -1,0 +1,6 @@
+transformation,QVR_mean,UCR_mean,recall_mean,QVR_std,UCR_std,recall_std
+No access control,1.0000,0.8629,1.0000,0.0000,0.0015,0.0000
+Thuillier,0.0000,0.0000,0.9999,0.0000,0.0000,0.0001
+Trans-RAG,0.0000,0.0000,0.9474,0.0000,0.0000,0.0027
+Fusion TR(+)Th,0.0000,0.0000,0.9474,0.0000,0.0000,0.0027
+DCPE (SDK),0.0000,0.0000,0.9729,0.0000,0.0000,0.0028
