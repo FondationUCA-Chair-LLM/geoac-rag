@@ -1,8 +1,7 @@
 # GeoAC-RAG: security evaluation of search-preserving geometric access control for RAG
 
 Companion repository of the paper **Isolation Is Not Confidentiality: Security Boundaries of
-Geometric Access Control in RAG** (Steve Durand Nouyep Noundjio et al., LIMOS, CNRS, Universite
-Clermont Auvergne), submitted to ACNS 2027. It evaluates, across several encoders of different
+Geometric Access Control in RAG** (submitted to **ACNS 2027**). It evaluates, across several encoders of different
 dimensions, four published search-preserving transformations (Trans-RAG, the key-parametrized
 dimension augmentation, DCPE, and their fusion) against two attacks based on aligned pairs, and
 measures policy isolation and policy-membership exposure. The reference results that produced the
@@ -10,11 +9,22 @@ tables of the paper are in `results_reference/`, and the complete derivations of
 `docs/derivations.pdf`. The anonymized copy used for the submission is at
 https://anonymous.4open.science/r/geoac-rag-repro.
 
+## Authors
+
+Steve Nouyep, Sébastien Salva, and Maxime Puys —
+Université Clermont Auvergne, CNRS, Clermont Auvergne INP, LIMOS,
+63000 Clermont-Ferrand, France.
+
+## Funding
+
+This work is supported by the Industrial Chair on Reliable and Confident
+Use of LLMs and by the MIAI Cluster, France 2030 (ANR-23-IACL-0006).
+
 ## Citation
 
 ```
-S. D. Nouyep Noundjio et al. Isolation Is Not Confidentiality: Security Boundaries of Geometric
-Access Control in RAG. Submitted to ACNS 2027 (under review).
+S. Nouyep, S. Salva, and M. Puys. Isolation Is Not Confidentiality: Security Boundaries of
+Geometric Access Control in RAG. Submitted to ACNS 2027 (under review).
 ```
 
 ## Contents and usage
