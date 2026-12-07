@@ -1,0 +1,353 @@
+construction,attack,pairs,n,overlap_running_max
+Thuillier,forge,target,10,0.038
+Thuillier,forge,target,20,0.11233333333333334
+Thuillier,forge,target,30,0.20299999999999996
+Thuillier,forge,target,50,0.32899999999999996
+Thuillier,forge,target,75,0.48366666666666663
+Thuillier,forge,target,100,0.6326666666666666
+Thuillier,forge,target,150,0.747
+Thuillier,forge,target,200,0.8003333333333333
+Thuillier,forge,target,300,0.8843333333333334
+Thuillier,forge,target,400,0.9223333333333334
+Thuillier,forge,target,500,0.9460000000000001
+Thuillier,forge,target,600,0.9583333333333335
+Thuillier,forge,target,800,0.9583333333333335
+Thuillier,forge,target,1000,0.9963333333333334
+Thuillier,forge,target,1200,0.9963333333333334
+Thuillier,forge,target,1500,0.9963333333333334
+Thuillier,forge,target,1800,0.9963333333333334
+Thuillier,forge,target,2100,0.9963333333333334
+Thuillier,forge,target,2400,0.9963333333333334
+Thuillier,forge,target,2800,0.9963333333333334
+Thuillier,forge,target,3200,0.9963333333333334
+Thuillier,forge,target,3500,0.9963333333333334
+Thuillier,forge,source,10,0.059
+Thuillier,forge,source,20,0.11833333333333333
+Thuillier,forge,source,30,0.19466666666666665
+Thuillier,forge,source,50,0.38366666666666666
+Thuillier,forge,source,75,0.5476666666666667
+Thuillier,forge,source,100,0.6536666666666666
+Thuillier,forge,source,150,0.759
+Thuillier,forge,source,200,0.8240000000000002
+Thuillier,forge,source,300,0.886
+Thuillier,forge,source,400,0.9340000000000002
+Thuillier,forge,source,500,0.9570000000000001
+Thuillier,forge,source,600,0.9620000000000001
+Thuillier,forge,source,800,0.9763333333333333
+Thuillier,forge,source,1000,0.9966666666666667
+Thuillier,forge,source,1200,0.9966666666666667
+Thuillier,forge,source,1500,0.9966666666666667
+Thuillier,forge,source,1800,0.9966666666666667
+Thuillier,forge,source,2100,0.9966666666666667
+Thuillier,forge,source,2400,0.9966666666666667
+Thuillier,forge,source,2800,0.9966666666666667
+Thuillier,forge,source,3200,0.9966666666666667
+Thuillier,forge,source,3500,0.9966666666666667
+Thuillier,recon,target,10,0.04033333333333333
+Thuillier,recon,target,20,0.11466666666666668
+Thuillier,recon,target,30,0.20700000000000002
+Thuillier,recon,target,50,0.3303333333333333
+Thuillier,recon,target,75,0.48866666666666675
+Thuillier,recon,target,100,0.637
+Thuillier,recon,target,150,0.7426666666666667
+Thuillier,recon,target,200,0.8153333333333334
+Thuillier,recon,target,300,0.8803333333333334
+Thuillier,recon,target,400,0.8943333333333334
+Thuillier,recon,target,500,0.9663333333333333
+Thuillier,recon,target,600,0.9826666666666669
+Thuillier,recon,target,800,0.9870000000000001
+Thuillier,recon,target,1000,1.0
+Thuillier,recon,target,1200,1.0
+Thuillier,recon,target,1500,1.0
+Thuillier,recon,target,1800,1.0
+Thuillier,recon,target,2100,1.0
+Thuillier,recon,target,2400,1.0
+Thuillier,recon,target,2800,1.0
+Thuillier,recon,target,3200,1.0
+Thuillier,recon,target,3500,1.0
+Thuillier,recon,source,10,0.059
+Thuillier,recon,source,20,0.11833333333333333
+Thuillier,recon,source,30,0.19866666666666666
+Thuillier,recon,source,50,0.398
+Thuillier,recon,source,75,0.5333333333333333
+Thuillier,recon,source,100,0.641
+Thuillier,recon,source,150,0.756
+Thuillier,recon,source,200,0.822
+Thuillier,recon,source,300,0.8836666666666667
+Thuillier,recon,source,400,0.9260000000000003
+Thuillier,recon,source,500,0.9333333333333333
+Thuillier,recon,source,600,0.9646666666666668
+Thuillier,recon,source,800,0.9880000000000001
+Thuillier,recon,source,1000,1.0
+Thuillier,recon,source,1200,1.0
+Thuillier,recon,source,1500,1.0
+Thuillier,recon,source,1800,1.0
+Thuillier,recon,source,2100,1.0
+Thuillier,recon,source,2400,1.0
+Thuillier,recon,source,2800,1.0
+Thuillier,recon,source,3200,1.0
+Thuillier,recon,source,3500,1.0
+Trans-RAG,forge,target,10,0.04
+Trans-RAG,forge,target,20,0.11633333333333333
+Trans-RAG,forge,target,30,0.19499999999999998
+Trans-RAG,forge,target,50,0.32
+Trans-RAG,forge,target,75,0.48100000000000004
+Trans-RAG,forge,target,100,0.48100000000000004
+Trans-RAG,forge,target,150,0.48100000000000004
+Trans-RAG,forge,target,200,0.48100000000000004
+Trans-RAG,forge,target,300,0.48100000000000004
+Trans-RAG,forge,target,400,0.48100000000000004
+Trans-RAG,forge,target,500,0.48100000000000004
+Trans-RAG,forge,target,600,0.48100000000000004
+Trans-RAG,forge,target,800,0.48100000000000004
+Trans-RAG,forge,target,1000,0.8366666666666668
+Trans-RAG,forge,target,1200,0.8740000000000001
+Trans-RAG,forge,target,1500,0.8846666666666668
+Trans-RAG,forge,target,1800,0.8846666666666668
+Trans-RAG,forge,target,2100,0.8996666666666667
+Trans-RAG,forge,target,2400,0.8996666666666667
+Trans-RAG,forge,target,2800,0.8996666666666667
+Trans-RAG,forge,target,3200,0.8996666666666667
+Trans-RAG,forge,target,3500,0.8996666666666667
+Trans-RAG,forge,source,10,0.005666666666666667
+Trans-RAG,forge,source,20,0.005666666666666667
+Trans-RAG,forge,source,30,0.005666666666666667
+Trans-RAG,forge,source,50,0.005666666666666667
+Trans-RAG,forge,source,75,0.005666666666666667
+Trans-RAG,forge,source,100,0.005666666666666667
+Trans-RAG,forge,source,150,0.005666666666666667
+Trans-RAG,forge,source,200,0.005666666666666667
+Trans-RAG,forge,source,300,0.005666666666666667
+Trans-RAG,forge,source,400,0.005666666666666667
+Trans-RAG,forge,source,500,0.005666666666666667
+Trans-RAG,forge,source,600,0.005666666666666667
+Trans-RAG,forge,source,800,0.005666666666666667
+Trans-RAG,forge,source,1000,0.005666666666666667
+Trans-RAG,forge,source,1200,0.005666666666666667
+Trans-RAG,forge,source,1500,0.005666666666666667
+Trans-RAG,forge,source,1800,0.005666666666666667
+Trans-RAG,forge,source,2100,0.005666666666666667
+Trans-RAG,forge,source,2400,0.005666666666666667
+Trans-RAG,forge,source,2800,0.005666666666666667
+Trans-RAG,forge,source,3200,0.005666666666666667
+Trans-RAG,forge,source,3500,0.005666666666666667
+Trans-RAG,recon,target,10,0.037000000000000005
+Trans-RAG,recon,target,20,0.10766666666666667
+Trans-RAG,recon,target,30,0.19766666666666668
+Trans-RAG,recon,target,50,0.32
+Trans-RAG,recon,target,75,0.4736666666666666
+Trans-RAG,recon,target,100,0.6079999999999999
+Trans-RAG,recon,target,150,0.7393333333333334
+Trans-RAG,recon,target,200,0.7956666666666666
+Trans-RAG,recon,target,300,0.8580000000000001
+Trans-RAG,recon,target,400,0.9090000000000001
+Trans-RAG,recon,target,500,0.9266666666666669
+Trans-RAG,recon,target,600,0.9266666666666669
+Trans-RAG,recon,target,800,0.9266666666666669
+Trans-RAG,recon,target,1000,0.9266666666666669
+Trans-RAG,recon,target,1200,0.9266666666666669
+Trans-RAG,recon,target,1500,0.9266666666666669
+Trans-RAG,recon,target,1800,0.9266666666666669
+Trans-RAG,recon,target,2100,0.9266666666666669
+Trans-RAG,recon,target,2400,0.9266666666666669
+Trans-RAG,recon,target,2800,0.9266666666666669
+Trans-RAG,recon,target,3200,0.9266666666666669
+Trans-RAG,recon,target,3500,0.9266666666666669
+Trans-RAG,recon,source,10,0.0006666666666666668
+Trans-RAG,recon,source,20,0.0006666666666666668
+Trans-RAG,recon,source,30,0.0030000000000000005
+Trans-RAG,recon,source,50,0.0030000000000000005
+Trans-RAG,recon,source,75,0.0030000000000000005
+Trans-RAG,recon,source,100,0.0030000000000000005
+Trans-RAG,recon,source,150,0.0030000000000000005
+Trans-RAG,recon,source,200,0.0030000000000000005
+Trans-RAG,recon,source,300,0.0030000000000000005
+Trans-RAG,recon,source,400,0.0030000000000000005
+Trans-RAG,recon,source,500,0.0030000000000000005
+Trans-RAG,recon,source,600,0.0030000000000000005
+Trans-RAG,recon,source,800,0.0030000000000000005
+Trans-RAG,recon,source,1000,0.0030000000000000005
+Trans-RAG,recon,source,1200,0.0030000000000000005
+Trans-RAG,recon,source,1500,0.0030000000000000005
+Trans-RAG,recon,source,1800,0.0030000000000000005
+Trans-RAG,recon,source,2100,0.0030000000000000005
+Trans-RAG,recon,source,2400,0.0030000000000000005
+Trans-RAG,recon,source,2800,0.0030000000000000005
+Trans-RAG,recon,source,3200,0.0030000000000000005
+Trans-RAG,recon,source,3500,0.0030000000000000005
+Fusion TR(+)Th,forge,target,10,0.04
+Fusion TR(+)Th,forge,target,20,0.11633333333333333
+Fusion TR(+)Th,forge,target,30,0.19666666666666666
+Fusion TR(+)Th,forge,target,50,0.318
+Fusion TR(+)Th,forge,target,75,0.4709999999999999
+Fusion TR(+)Th,forge,target,100,0.4709999999999999
+Fusion TR(+)Th,forge,target,150,0.4709999999999999
+Fusion TR(+)Th,forge,target,200,0.4709999999999999
+Fusion TR(+)Th,forge,target,300,0.4709999999999999
+Fusion TR(+)Th,forge,target,400,0.4709999999999999
+Fusion TR(+)Th,forge,target,500,0.4709999999999999
+Fusion TR(+)Th,forge,target,600,0.4709999999999999
+Fusion TR(+)Th,forge,target,800,0.4709999999999999
+Fusion TR(+)Th,forge,target,1000,0.8366666666666668
+Fusion TR(+)Th,forge,target,1200,0.8740000000000001
+Fusion TR(+)Th,forge,target,1500,0.8846666666666668
+Fusion TR(+)Th,forge,target,1800,0.8846666666666668
+Fusion TR(+)Th,forge,target,2100,0.8996666666666667
+Fusion TR(+)Th,forge,target,2400,0.8996666666666667
+Fusion TR(+)Th,forge,target,2800,0.8996666666666667
+Fusion TR(+)Th,forge,target,3200,0.8996666666666667
+Fusion TR(+)Th,forge,target,3500,0.8996666666666667
+Fusion TR(+)Th,forge,source,10,0.005666666666666667
+Fusion TR(+)Th,forge,source,20,0.005666666666666667
+Fusion TR(+)Th,forge,source,30,0.005666666666666667
+Fusion TR(+)Th,forge,source,50,0.005666666666666667
+Fusion TR(+)Th,forge,source,75,0.005666666666666667
+Fusion TR(+)Th,forge,source,100,0.005666666666666667
+Fusion TR(+)Th,forge,source,150,0.005666666666666667
+Fusion TR(+)Th,forge,source,200,0.005666666666666667
+Fusion TR(+)Th,forge,source,300,0.005666666666666667
+Fusion TR(+)Th,forge,source,400,0.005666666666666667
+Fusion TR(+)Th,forge,source,500,0.005666666666666667
+Fusion TR(+)Th,forge,source,600,0.005666666666666667
+Fusion TR(+)Th,forge,source,800,0.005666666666666667
+Fusion TR(+)Th,forge,source,1000,0.005666666666666667
+Fusion TR(+)Th,forge,source,1200,0.005666666666666667
+Fusion TR(+)Th,forge,source,1500,0.005666666666666667
+Fusion TR(+)Th,forge,source,1800,0.005666666666666667
+Fusion TR(+)Th,forge,source,2100,0.005666666666666667
+Fusion TR(+)Th,forge,source,2400,0.005666666666666667
+Fusion TR(+)Th,forge,source,2800,0.005666666666666667
+Fusion TR(+)Th,forge,source,3200,0.005666666666666667
+Fusion TR(+)Th,forge,source,3500,0.005666666666666667
+Fusion TR(+)Th,recon,target,10,0.03933333333333334
+Fusion TR(+)Th,recon,target,20,0.11166666666666666
+Fusion TR(+)Th,recon,target,30,0.19933333333333333
+Fusion TR(+)Th,recon,target,50,0.323
+Fusion TR(+)Th,recon,target,75,0.4793333333333334
+Fusion TR(+)Th,recon,target,100,0.6146666666666666
+Fusion TR(+)Th,recon,target,150,0.743
+Fusion TR(+)Th,recon,target,200,0.8053333333333333
+Fusion TR(+)Th,recon,target,300,0.8533333333333335
+Fusion TR(+)Th,recon,target,400,0.9076666666666668
+Fusion TR(+)Th,recon,target,500,0.9296666666666668
+Fusion TR(+)Th,recon,target,600,0.9363333333333332
+Fusion TR(+)Th,recon,target,800,0.9363333333333332
+Fusion TR(+)Th,recon,target,1000,0.9363333333333332
+Fusion TR(+)Th,recon,target,1200,0.9363333333333332
+Fusion TR(+)Th,recon,target,1500,0.9363333333333332
+Fusion TR(+)Th,recon,target,1800,0.9363333333333332
+Fusion TR(+)Th,recon,target,2100,0.9363333333333332
+Fusion TR(+)Th,recon,target,2400,0.9363333333333332
+Fusion TR(+)Th,recon,target,2800,0.9363333333333332
+Fusion TR(+)Th,recon,target,3200,0.9363333333333332
+Fusion TR(+)Th,recon,target,3500,0.9363333333333332
+Fusion TR(+)Th,recon,source,10,0.0006666666666666668
+Fusion TR(+)Th,recon,source,20,0.0006666666666666668
+Fusion TR(+)Th,recon,source,30,0.0030000000000000005
+Fusion TR(+)Th,recon,source,50,0.0030000000000000005
+Fusion TR(+)Th,recon,source,75,0.0030000000000000005
+Fusion TR(+)Th,recon,source,100,0.0030000000000000005
+Fusion TR(+)Th,recon,source,150,0.0030000000000000005
+Fusion TR(+)Th,recon,source,200,0.0030000000000000005
+Fusion TR(+)Th,recon,source,300,0.0030000000000000005
+Fusion TR(+)Th,recon,source,400,0.0030000000000000005
+Fusion TR(+)Th,recon,source,500,0.0030000000000000005
+Fusion TR(+)Th,recon,source,600,0.0030000000000000005
+Fusion TR(+)Th,recon,source,800,0.0030000000000000005
+Fusion TR(+)Th,recon,source,1000,0.0030000000000000005
+Fusion TR(+)Th,recon,source,1200,0.0030000000000000005
+Fusion TR(+)Th,recon,source,1500,0.0030000000000000005
+Fusion TR(+)Th,recon,source,1800,0.0030000000000000005
+Fusion TR(+)Th,recon,source,2100,0.0030000000000000005
+Fusion TR(+)Th,recon,source,2400,0.0030000000000000005
+Fusion TR(+)Th,recon,source,2800,0.0030000000000000005
+Fusion TR(+)Th,recon,source,3200,0.0030000000000000005
+Fusion TR(+)Th,recon,source,3500,0.0030000000000000005
+DCPE (SDK),forge,target,10,0.03766666666666667
+DCPE (SDK),forge,target,20,0.112
+DCPE (SDK),forge,target,30,0.20333333333333334
+DCPE (SDK),forge,target,50,0.33
+DCPE (SDK),forge,target,75,0.46366666666666667
+DCPE (SDK),forge,target,100,0.46366666666666667
+DCPE (SDK),forge,target,150,0.46366666666666667
+DCPE (SDK),forge,target,200,0.46366666666666667
+DCPE (SDK),forge,target,300,0.46366666666666667
+DCPE (SDK),forge,target,400,0.46366666666666667
+DCPE (SDK),forge,target,500,0.46366666666666667
+DCPE (SDK),forge,target,600,0.46366666666666667
+DCPE (SDK),forge,target,800,0.46366666666666667
+DCPE (SDK),forge,target,1000,0.8933333333333333
+DCPE (SDK),forge,target,1200,0.8963333333333332
+DCPE (SDK),forge,target,1500,0.8990000000000001
+DCPE (SDK),forge,target,1800,0.9006666666666668
+DCPE (SDK),forge,target,2100,0.9036666666666667
+DCPE (SDK),forge,target,2400,0.9036666666666667
+DCPE (SDK),forge,target,2800,0.9036666666666667
+DCPE (SDK),forge,target,3200,0.9036666666666667
+DCPE (SDK),forge,target,3500,0.9036666666666667
+DCPE (SDK),forge,source,10,0.0030000000000000005
+DCPE (SDK),forge,source,20,0.0030000000000000005
+DCPE (SDK),forge,source,30,0.0033333333333333335
+DCPE (SDK),forge,source,50,0.005
+DCPE (SDK),forge,source,75,0.005
+DCPE (SDK),forge,source,100,0.005
+DCPE (SDK),forge,source,150,0.005
+DCPE (SDK),forge,source,200,0.005
+DCPE (SDK),forge,source,300,0.005
+DCPE (SDK),forge,source,400,0.005
+DCPE (SDK),forge,source,500,0.005
+DCPE (SDK),forge,source,600,0.005
+DCPE (SDK),forge,source,800,0.005
+DCPE (SDK),forge,source,1000,0.005
+DCPE (SDK),forge,source,1200,0.005
+DCPE (SDK),forge,source,1500,0.005
+DCPE (SDK),forge,source,1800,0.005
+DCPE (SDK),forge,source,2100,0.005
+DCPE (SDK),forge,source,2400,0.005
+DCPE (SDK),forge,source,2800,0.005
+DCPE (SDK),forge,source,3200,0.005
+DCPE (SDK),forge,source,3500,0.005
+DCPE (SDK),recon,target,10,0.03833333333333333
+DCPE (SDK),recon,target,20,0.112
+DCPE (SDK),recon,target,30,0.2053333333333333
+DCPE (SDK),recon,target,50,0.3266666666666667
+DCPE (SDK),recon,target,75,0.46166666666666656
+DCPE (SDK),recon,target,100,0.5753333333333334
+DCPE (SDK),recon,target,150,0.6970000000000001
+DCPE (SDK),recon,target,200,0.76
+DCPE (SDK),recon,target,300,0.8296666666666668
+DCPE (SDK),recon,target,400,0.8680000000000001
+DCPE (SDK),recon,target,500,0.8783333333333333
+DCPE (SDK),recon,target,600,0.8783333333333333
+DCPE (SDK),recon,target,800,0.8783333333333333
+DCPE (SDK),recon,target,1000,0.9036666666666667
+DCPE (SDK),recon,target,1200,0.9086666666666667
+DCPE (SDK),recon,target,1500,0.9086666666666667
+DCPE (SDK),recon,target,1800,0.9086666666666667
+DCPE (SDK),recon,target,2100,0.9103333333333334
+DCPE (SDK),recon,target,2400,0.9103333333333334
+DCPE (SDK),recon,target,2800,0.9103333333333334
+DCPE (SDK),recon,target,3200,0.9103333333333334
+DCPE (SDK),recon,target,3500,0.9103333333333334
+DCPE (SDK),recon,source,10,0.005666666666666666
+DCPE (SDK),recon,source,20,0.009000000000000001
+DCPE (SDK),recon,source,30,0.009000000000000001
+DCPE (SDK),recon,source,50,0.009000000000000001
+DCPE (SDK),recon,source,75,0.009000000000000001
+DCPE (SDK),recon,source,100,0.009000000000000001
+DCPE (SDK),recon,source,150,0.009000000000000001
+DCPE (SDK),recon,source,200,0.009000000000000001
+DCPE (SDK),recon,source,300,0.009000000000000001
+DCPE (SDK),recon,source,400,0.009000000000000001
+DCPE (SDK),recon,source,500,0.009000000000000001
+DCPE (SDK),recon,source,600,0.009000000000000001
+DCPE (SDK),recon,source,800,0.009000000000000001
+DCPE (SDK),recon,source,1000,0.009000000000000001
+DCPE (SDK),recon,source,1200,0.009000000000000001
+DCPE (SDK),recon,source,1500,0.009000000000000001
+DCPE (SDK),recon,source,1800,0.009000000000000001
+DCPE (SDK),recon,source,2100,0.009000000000000001
+DCPE (SDK),recon,source,2400,0.009000000000000001
+DCPE (SDK),recon,source,2800,0.009000000000000001
+DCPE (SDK),recon,source,3200,0.009000000000000001
+DCPE (SDK),recon,source,3500,0.009000000000000001

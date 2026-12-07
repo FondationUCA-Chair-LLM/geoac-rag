@@ -1,0 +1,13 @@
+encoder,d,construction,D,forge_target_nstar_0.8,forge_target_ceiling,forge_source_nstar_0.8,forge_source_ceiling,recon_target_nstar_0.8,recon_target_ceiling,recon_source_nstar_0.8,recon_source_ceiling,direct_target_hit,direct_overlap_legit,iface_q_target_hit,iface_q_overlap_legit,iface_fv_target_hit,iface_fv_overlap_legit,chance_hit_rate
+sentence-transformers/all-MiniLM-L6-v2,384,Thuillier,397,300,0.981,300,0.973,300,1.0,300,1.0,1.0,0.908,0.0,0.0,n/a (D != d),n/a (D != d),0.3571
+sentence-transformers/all-MiniLM-L6-v2,384,Trans-RAG,384,500,0.863,,0.003,300,0.86,,0.01,1.0,0.8727,0.0,0.0,0.0,0.0,0.3571
+sentence-transformers/all-MiniLM-L6-v2,384,Fusion TR(+)Th,397,500,0.863,,0.003,200,0.86,,0.01,1.0,0.8727,0.0,0.0,n/a (D != d),n/a (D != d),0.3571
+sentence-transformers/all-MiniLM-L6-v2,384,DCPE (SDK),384,500,0.904,,0.004,300,0.906,,0.004,1.0,0.9027,0.0,0.0,0.2773,0.0,0.3571
+sentence-transformers/all-mpnet-base-v2,768,Thuillier,781,200,0.996,200,0.997,200,1.0,200,1.0,1.0,0.9047,0.0,0.0,n/a (D != d),n/a (D != d),0.3571
+sentence-transformers/all-mpnet-base-v2,768,Trans-RAG,768,1000,0.9,,0.006,300,0.927,,0.003,1.0,0.879,0.0,0.0,0.0,0.0,0.3571
+sentence-transformers/all-mpnet-base-v2,768,Fusion TR(+)Th,781,1000,0.9,,0.006,200,0.936,,0.003,1.0,0.879,0.0,0.0,n/a (D != d),n/a (D != d),0.3571
+sentence-transformers/all-mpnet-base-v2,768,DCPE (SDK),768,1000,0.904,,0.005,300,0.91,,0.009,1.0,0.9013,0.0,0.0,0.4533,0.001,0.3571
+thenlper/gte-large,1024,Thuillier,1037,300,1.0,300,0.997,300,1.0,300,1.0,1.0,0.9393,0.0,0.0,n/a (D != d),n/a (D != d),0.3571
+thenlper/gte-large,1024,Trans-RAG,1024,1800,0.843,,0.002,400,0.873,,0.012,1.0,0.8433,0.0,0.0,0.0,0.0,0.3571
+thenlper/gte-large,1024,Fusion TR(+)Th,1037,1800,0.843,,0.002,400,0.882,,0.012,1.0,0.8433,0.0,0.0,n/a (D != d),n/a (D != d),0.3571
+thenlper/gte-large,1024,DCPE (SDK),1024,1200,0.898,,0.004,400,0.889,,0.007,1.0,0.896,0.0,0.0,0.0,0.0,0.3571

@@ -6,12 +6,11 @@ dimensions, four published search-preserving transformations (Trans-RAG, the key
 dimension augmentation, DCPE, and their fusion) against two attacks based on aligned pairs, and
 measures policy isolation and policy-membership exposure. The reference results that produced the
 tables of the paper are in `results_reference/`, and the complete derivations of Section 4 are in
-`docs/derivations.pdf`. The anonymized copy used for the submission is at
-https://anonymous.4open.science/r/geoac-rag-repro.
+`docs/derivations.pdf`. Archived on Zenodo: DOI to be added.
 
 ## Authors
 
-Steve Nouyep, Sébastien Salva, and Maxime Puys —
+Steve Nouyep, Maxime Puys, and Sébastien Salva —
 Université Clermont Auvergne, CNRS, Clermont Auvergne INP, LIMOS,
 63000 Clermont-Ferrand, France.
 
@@ -23,7 +22,7 @@ Use of LLMs and by the MIAI Cluster, France 2030 (ANR-23-IACL-0006).
 ## Citation
 
 ```
-S. Nouyep, S. Salva, and M. Puys. Isolation Is Not Confidentiality: Security Boundaries of
+S. Nouyep, M. Puys, and S. Salva. Isolation Is Not Confidentiality: Security Boundaries of
 Geometric Access Control in RAG. Submitted to ACNS 2027 (under review).
 ```
 
@@ -61,6 +60,12 @@ and **policy-membership hiding** (the ARI of an unsupervised clustering of the s
 representations against the true partition into policies, which measures whether the provider of the
 vector database can re-identify the policy).
 
+Finally, the weight of the two adversarial assumptions behind the paired attacks is measured
+(`exp_assumptions.py`): (E1) both attacks repeated with aligned pairs of the **adversary's own
+policy only**, i.e. without collusion, and (E2) the forged query submitted **through the trusted
+server**, which applies the adversary's own transformation before searching the shared
+multi-policy store, instead of directly to the vector database.
+
 ## Why several encoders
 
 The central point is to show that **reconstruction cost does not grow with the encoder dimension**
@@ -77,8 +82,9 @@ bash run_all.sh
 
 This creates a venv, installs the dependencies (`requirements.txt`), then runs the following in
 sequence: each encoder encodes the corpus; the attacks (reconstruction and query forgery), isolation/recall,
-and membership (ARI) run per encoder; and finally the results are aggregated. Encoding uses the GPU
-if one is available (via `sentence-transformers`).
+membership (ARI) and the adversarial-assumptions measurements run per encoder; and finally the results are
+aggregated. Encoding uses the GPU if one is available (via `sentence-transformers`).
+`requirements.lock.txt` lists the exact package versions (Python 3.12.3) of the reference results.
 
 Option: `bash run_all.sh --force-embeddings` to re-encode even if a cache exists.
 
@@ -96,9 +102,18 @@ Option: `bash run_all.sh --force-embeddings` to re-encode even if a cache exists
   - `related_work_policy_utility.csv` - authorized recall@10 (relevance = the other chunks of the
     same source document): unfiltered vs oracle pre-filter vs geometric, i.e. how much policy
     isolation restores retrieval utility;
+  - `related_work_assumptions.csv` / `_curve.csv` / `.json` - E1: `n*` and overlap ceiling of
+    reconstruction and forgery with pairs of the target policy (collusion) and with pairs of the
+    adversary's own policy only (no collusion);
+  - `related_work_interface.csv` - E2: fraction of target-policy chunks and overlap with the
+    legitimate target top-10 when the forged query is submitted directly, through the interface as a
+    clear query, or through the interface as the forged vector (rejected by dimension for the
+    augmented mechanisms), with the chance level (share of the target in the store);
   - `fig_attacks.{pdf,png}` - 2 panels (reconstruction | query forgery), if matplotlib is present.
 - `results/summary_nstar_vs_d.csv` / `.json` - **the key table**: the `n*` of each transformation for
   every encoder dimension (one row per encoder × transformation).
+- `results/summary_assumptions.csv` - E1 and E2 merged over encoders (one row per encoder ×
+  transformation).
 - `results/effective_rank.csv` - participation ratio and number of directions at 90% variance per
   encoder (why reconstruction cost does not grow with the encoder dimension).
 - `results/utility_retrieval.csv` - retrieval quality (Recall@10, nDCG@10) on MS MARCO and BEIR
@@ -140,6 +155,9 @@ The CSV/JSON files are enough to replay the figures locally (`python fig_attacks
 
 ## Notes
 
+- **Corpus.** `data/medquad_abac.npz` is built from MedQuAD (Ben Abacha and Demner-Fushman, 2019;
+  Hugging Face `lavita/MedQuAD`, CC BY 4.0): 54,269 chunks, each given synthetic access-control
+  attributes (document type, project, region) from which the policies are derived.
 - **DCPE** requires the `ironcore-alloy` SDK, which is available only on **Linux/macOS** (there is no
   Windows wheel). On the Linux server it installs and DCPE is included automatically; elsewhere the
   DCPE row is **skipped cleanly** and the other three transformations still run.
@@ -161,9 +179,13 @@ geoac-rag-repro/
 ├── exp_frontier.py       # reconstruction + query forgery (one run per encoder)
 ├── exp_isolation.py      # isolation + recall
 ├── exp_membership.py     # policy-membership hiding (clustering, ARI/NMI)
+├── exp_assumptions.py    # weight of the adversarial assumptions (no collusion; through the interface)
 ├── fig_attacks.py        # 2-panel figure per encoder (optional)
 ├── fig_nstar_vs_d.py     # n* vs dimension figure (optional)
 ├── requirements.txt
+├── requirements.lock.txt # exact versions of the reference results (Python 3.12.3)
+├── CITATION.cff          # citation metadata (authors, ORCID, paper)
+├── LICENSE               # MIT for our code; vendored/ keeps its own terms
 ├── geoac/                # io + embeddings (minimal version)
 ├── attacks/              # attack harness based on aligned pairs (reconstruction + query forgery)
 ├── vendored/             # third-party transformations, verbatim (+ SOURCE.md, commits)

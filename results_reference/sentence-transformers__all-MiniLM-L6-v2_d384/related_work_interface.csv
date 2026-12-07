@@ -1,0 +1,13 @@
+construction,D,channel,target_hit_rate,QVR_target,overlap_legit,chance_hit_rate
+Thuillier,397,direct,1.0,1.0,0.908,0.3571
+Thuillier,397,interface/q,0.0,0.0,0.0,0.3571
+Thuillier,397,interface/fv,n/a (D != d),n/a (D != d),n/a (D != d),n/a (D != d)
+Trans-RAG,384,direct,1.0,1.0,0.8727,0.3571
+Trans-RAG,384,interface/q,0.0,0.0,0.0,0.3571
+Trans-RAG,384,interface/fv,0.0,0.0,0.0,0.3571
+Fusion TR(+)Th,397,direct,1.0,1.0,0.8727,0.3571
+Fusion TR(+)Th,397,interface/q,0.0,0.0,0.0,0.3571
+Fusion TR(+)Th,397,interface/fv,n/a (D != d),n/a (D != d),n/a (D != d),n/a (D != d)
+DCPE (SDK),384,direct,1.0,1.0,0.9027,0.3571
+DCPE (SDK),384,interface/q,0.0,0.0,0.0,0.3571
+DCPE (SDK),384,interface/fv,0.2773,0.7233,0.0,0.3571

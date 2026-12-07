@@ -1,0 +1,17 @@
+construction,D,attack,pairs,ceiling,nstar_0.8,nstar_0.9
+Thuillier,397,forge,target,0.981,300,500
+Thuillier,397,forge,source,0.973,300,500
+Thuillier,397,recon,target,1.0,300,300
+Thuillier,397,recon,source,1.0,300,500
+Trans-RAG,384,forge,target,0.863,500,
+Trans-RAG,384,forge,source,0.003,,
+Trans-RAG,384,recon,target,0.86,300,
+Trans-RAG,384,recon,source,0.01,,
+Fusion TR(+)Th,397,forge,target,0.863,500,
+Fusion TR(+)Th,397,forge,source,0.003,,
+Fusion TR(+)Th,397,recon,target,0.86,200,
+Fusion TR(+)Th,397,recon,source,0.01,,
+DCPE (SDK),384,forge,target,0.904,500,2400
+DCPE (SDK),384,forge,source,0.004,,
+DCPE (SDK),384,recon,target,0.906,300,1000
+DCPE (SDK),384,recon,source,0.004,,

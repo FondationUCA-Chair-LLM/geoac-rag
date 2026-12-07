@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "GeoAC-RAG: security evaluation of search-preserving geometric access control for RAG"
+type: software
+authors:
+  - family-names: Nouyep
+    given-names: Steve
+    orcid: "https://orcid.org/0009-0005-5748-395X"
+    affiliation: "Université Clermont Auvergne, CNRS, Clermont Auvergne INP, LIMOS, Clermont-Ferrand, France"
+  - family-names: Puys
+    given-names: Maxime
+    orcid: "https://orcid.org/0000-0001-6127-9816"
+    affiliation: "Université Clermont Auvergne, CNRS, Clermont Auvergne INP, LIMOS, Clermont-Ferrand, France"
+  - family-names: Salva
+    given-names: Sébastien
+    orcid: "https://orcid.org/0009-0003-2432-9097"
+    affiliation: "Université Clermont Auvergne, CNRS, Clermont Auvergne INP, LIMOS, Clermont-Ferrand, France"
+repository-code: "https://github.com/FondationUCA-Chair-LLM/geoac-rag"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-07
+preferred-citation:
+  type: conference-paper
+  title: "Isolation Is Not Confidentiality: Security Boundaries of Geometric Access Control in RAG"
+  authors:
+    - family-names: Nouyep
+      given-names: Steve
+    - family-names: Puys
+      given-names: Maxime
+    - family-names: Salva
+      given-names: Sébastien
+  conference:
+    name: "Applied Cryptography and Network Security (ACNS 2027)"
+  year: 2027
+  notes: "Submitted, under review."

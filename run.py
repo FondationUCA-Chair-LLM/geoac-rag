@@ -5,7 +5,9 @@ For each encoder in config.py, chains together:
   1. building the embeddings (build_embeddings);
   2. the reconstruction + forge attack (exp_frontier.py);
   3. isolation + recall (exp_isolation.py);
-  4. membership / policy-hiding via clustering (exp_membership.py, ARI).
+  4. membership / policy-hiding via clustering (exp_membership.py, ARI);
+  5. the weight of the two adversarial assumptions (exp_assumptions.py): both attacks with pairs
+     of another policy only (no collusion), and forgery through the trusted interface.
 Each encoder writes to results/<encoder>_d<d>/. At the end, the n* threshold of every
 encoder is aggregated into results/summary_nstar_vs_d.{csv,json}: this is the table showing
 that reconstruction cost does not grow with the encoder dimension, while forgery cost does.
@@ -86,6 +88,44 @@ def aggregate(encoders):
     print("[->] results/summary_nstar_vs_d.json")
 
 
+def aggregate_assumptions(encoders):
+    """Merge the per-encoder outputs of exp_assumptions.py into one table: for each encoder x
+    construction, the cost of both attacks with target-policy pairs (collusion) and with pairs of
+    the adversary's own policy only, plus the three submission channels of the forged query."""
+    rows = []
+    for enc in encoders:
+        outdir = os.path.join(RESULTS, f"{_safe(enc['name'])}_d{enc['d']}")
+        asm = _read_csv(os.path.join(outdir, "related_work_assumptions.csv"))
+        iface = _read_csv(os.path.join(outdir, "related_work_interface.csv"))
+        if not asm:
+            continue
+        by = {}
+        for r in asm:
+            by.setdefault(r["construction"], {"D": r["D"]})[f"{r['attack']}_{r['pairs']}"] = r
+        ch = {}
+        for r in iface:
+            ch.setdefault(r["construction"], {})[r["channel"]] = r
+        for name, v in by.items():
+            row = {"encoder": enc["name"], "d": enc["d"], "construction": name, "D": v["D"]}
+            for key in ("forge_target", "forge_source", "recon_target", "recon_source"):
+                r = v.get(key, {})
+                row[f"{key}_nstar_0.8"] = r.get("nstar_0.8", "")
+                row[f"{key}_ceiling"] = r.get("ceiling", "")
+            for c, tag in (("direct", "direct"), ("interface/q", "iface_q"), ("interface/fv", "iface_fv")):
+                r = ch.get(name, {}).get(c, {})
+                row[f"{tag}_target_hit"] = r.get("target_hit_rate", "")
+                row[f"{tag}_overlap_legit"] = r.get("overlap_legit", "")
+            row["chance_hit_rate"] = ch.get(name, {}).get("direct", {}).get("chance_hit_rate", "")
+            rows.append(row)
+    if not rows:
+        print("[i] no exp_assumptions output found: summary_assumptions skipped.")
+        return
+    cols = list(rows[0].keys())
+    with open(os.path.join(RESULTS, "summary_assumptions.csv"), "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=cols); w.writeheader(); w.writerows(rows)
+    print(f"[->] results/summary_assumptions.csv  ({len(rows)} rows)")
+
+
 def make_figures(encoders):
     """Optional figures (if matplotlib is present): 2 panels per encoder + aggregated n* vs d."""
     try:
@@ -116,12 +156,14 @@ def main():
         _run("exp_frontier.py", env)
         _run("exp_isolation.py", env)
         _run("exp_membership.py", env)
+        _run("exp_assumptions.py", env)
 
     print("\n=== 2b) RETRIEVAL UTILITY (MS MARCO + BEIR, real qrels) ===", flush=True)
     subprocess.run([sys.executable, os.path.join(HERE, "exp_utility.py")], cwd=HERE)
 
     print("\n=== 3) AGGREGATION ===", flush=True)
     aggregate(encoders)
+    aggregate_assumptions(encoders)
     print("\n=== 4) FIGURES (optional) ===", flush=True)
     make_figures(encoders)
     print("\n[DONE] Results in results/ (one folder per encoder + summary_nstar_vs_d).")
