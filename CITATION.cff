@@ -16,6 +16,7 @@ authors:
     orcid: "https://orcid.org/0009-0003-2432-9097"
     affiliation: "Université Clermont Auvergne, CNRS, Clermont Auvergne INP, LIMOS, Clermont-Ferrand, France"
 repository-code: "https://github.com/FondationUCA-Chair-LLM/geoac-rag"
+doi: 10.5281/zenodo.24939207
 license: MIT
 version: 1.0.0
 date-released: 2026-12-07

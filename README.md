@@ -6,7 +6,7 @@ dimensions, four published search-preserving transformations (Trans-RAG, the key
 dimension augmentation, DCPE, and their fusion) against two attacks based on aligned pairs, and
 measures policy isolation and policy-membership exposure. The reference results that produced the
 tables of the paper are in `results_reference/`, and the complete derivations of Section 4 are in
-`docs/derivations.pdf`. Archived on Zenodo: DOI to be added.
+`docs/derivations.pdf`. Archived on Zenodo: https://doi.org/10.5281/zenodo.24939206 (this release: https://doi.org/10.5281/zenodo.24939207).
 
 ## Authors
 
