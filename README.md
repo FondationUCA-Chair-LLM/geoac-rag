@@ -10,7 +10,8 @@ tables of the paper are in `results_reference/`, and the complete derivations of
 
 ## Authors
 
-Steve Nouyep, Maxime Puys, and Sébastien Salva —
+Steve Nouyep, Maxime Puys, and Sébastien Salva.
+
 Université Clermont Auvergne, CNRS, Clermont Auvergne INP, LIMOS,
 63000 Clermont-Ferrand, France.
 
@@ -121,6 +122,9 @@ Option: `bash run_all.sh --force-embeddings` to re-encode even if a cache exists
   the transformations preserve retrieval on standard benchmarks with real relevance judgments.
 - `results/fig_nstar_vs_d.{pdf,png}` - `n*` as a function of `d`, with the `n = d` reference.
 
+The CSV/JSON files are enough to replay the figures locally (`python fig_attacks.py`,
+`python fig_nstar_vs_d.py`).
+
 ## Reference results (`results_reference/`)
 
 `results_reference/` holds the result files produced on our evaluation server (Ubuntu 24.04, Intel Xeon
@@ -141,17 +145,6 @@ condition M² > 2 (with its tightness and the shared-rotation case), the probabi
 obtained without an anchor, and what the least-squares estimator recovers from aligned pairs
 (reconstruction error ‖(I − P_S) e‖, and the fact that reconstruction and query forgery induce the
 same ranking in the linear noise-free case).
-
-## Retrieving the results
-
-Everything is under `results/`. From your machine:
-
-```bash
-scp -r <user>@<host>:/path/to/geoac-rag-repro/results ./results_eval
-```
-
-The CSV/JSON files are enough to replay the figures locally (`python fig_attacks.py`,
-`python fig_nstar_vs_d.py`).
 
 ## Notes
 
